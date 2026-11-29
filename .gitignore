@@ -1,0 +1,17 @@
+# KiCad temporary and backup files
+pcb/*-backups/
+pcb/~*.lck
+pcb/*-save.kicad_*
+pcb/*.kicad_prl
+.history/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# OS and editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+~$*.csv

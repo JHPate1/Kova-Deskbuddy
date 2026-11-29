@@ -1,0 +1,224 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "7b9a1119-02e7-43dc-85d8-3076e18abd43")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 85.09 97.79)
+		(size 63.5 36.83)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 180 1 194 1)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4786e15d-0ec0-490c-b8b9-183b61753691")
+		(property "Sheetname" "Audio"
+			(at 85.09 97.0784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Audio.kicad_sch"
+			(at 85.09 135.2046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Field2" ""
+			(at 85.09 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Kova"
+				(path "/7b9a1119-02e7-43dc-85d8-3076e18abd43"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 85.09 54.61)
+		(size 63.5 38.1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 180 1 194 1)
+		)
+		(fill
+			(color 0 0 255 0)
+		)
+		(uuid "6e44767b-6e35-42bf-83a2-bafe711a8c3d")
+		(property "Sheetname" "power"
+			(at 85.09 53.8984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power.kicad_sch"
+			(at 85.09 93.2946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Kova"
+				(path "/7b9a1119-02e7-43dc-85d8-3076e18abd43"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 149.86 102.87)
+		(size 64.77 31.75)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 180 1 194 1)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "969c1c34-ee0a-41ad-9c52-934882024d3e")
+		(property "Sheetname" "Core"
+			(at 149.86 102.1584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Core.kicad_sch"
+			(at 149.86 135.2046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Field2" ""
+			(at 149.86 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Kova"
+				(path "/7b9a1119-02e7-43dc-85d8-3076e18abd43"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 149.86 54.61)
+		(size 64.77 43.18)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 180 1 194 1)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "bf730971-8473-4843-b051-40428ff75242")
+		(property "Sheetname" "Sensor"
+			(at 149.86 53.8984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Sensor.kicad_sch"
+			(at 149.86 98.3746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Kova"
+				(path "/7b9a1119-02e7-43dc-85d8-3076e18abd43"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
